@@ -1,4 +1,4 @@
-# Constrained Participatory Budgeting: greedy vs. NSGA-II (with an exact reference)
+# Constrained Participatory Budgeting: greedy vs. NSGA-II
 
 Course project, Combinatorial Optimization, Fall 2026, University of Louisville.
 
@@ -83,5 +83,4 @@ Scripts run from the project folder. `runner.py` resumes from rows already in it
 ## Reference
 
 Faliszewski et al., Participatory Budgeting: Data, Tools and Analysis (Pabulib), and Deb et al., "A fast
-and elitist multiobjective genetic algorithm: NSGA-II", IEEE Trans. Evol. Comput., 2002. Verify
-full citations before using them in the report.
+and elitist multiobjective genetic algorithm: NSGA-II", IEEE Trans. Evol. Comput., 2002.
